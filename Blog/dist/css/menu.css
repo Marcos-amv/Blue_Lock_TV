@@ -309,7 +309,7 @@ body.dark .switch::before{
 }
 
 .page-header {
-    background-image: url("../dist/Imagens/Capa_Site/capa2.jpeg"); /* caminho da imagem */
+    background-image: url(../imagens/Capa_Site/capa2.jpeg); /* caminho da imagem */
     background-size: cover;       /* cobre todo o header */
     background-position: center;  /* centraliza */
     background-repeat: no-repeat;
