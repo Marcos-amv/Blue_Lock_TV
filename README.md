@@ -1,3 +1,5 @@
+<img width="1885" height="830" alt="blue_Lock_TV" src="https://github.com/user-attachments/assets/cc4161fa-44f1-4f92-9ebe-7b51da536d47" />## 🖥️ Prévia do projeto
+
 # BLUE LOCK TV ⚽
 
 O **BLUE LOCK TV** é um projeto de blog temático inspirado no universo do anime e mangá *Blue Lock*. Desenvolvido com HTML, CSS e JavaScript, o projeto apresenta matérias autorais sobre personagens, além de uma estrutura de navegação organizada para explorar diferentes conteúdos relacionados à obra.
@@ -90,3 +92,5 @@ O BLUE LOCK TV foi desenvolvido com o objetivo de praticar conhecimentos em dese
 **Desenvolvido por Marcos Paulo**
 
 [GitHub](https://github.com/Marcos-amv) · [LinkedIn](https://www.linkedin.com/in/marcos-paulo-jorge-souza-silva/)
+
+
